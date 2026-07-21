@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaBank - Smart Digital Banking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+
+    <header class="site-header">
+      <div class="logo-wrap">
+        <div class="logo-dot"></div>
+        <span>NovaBank</span>
+      </div>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#security">Security</a>
+        <a href="#insights">Insights</a>
+      </nav>
+      <button class="nav-btn">Open Account</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">Finance in Motion</p>
+          <h1>Banking That Feels Human, Fast, and Secure.</h1>
+          <p>
+            Manage spending, save smarter, and get instant help from our AI banking robot,
+            available 24/7.
+          </p>
+          <div class="hero-cta">
+            <button class="primary">Start Banking</button>
+            <button class="ghost" id="open-chat-hero">Talk To Robot Bot</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p>Portfolio Snapshot</p>
+          <h2>$48,920.22</h2>
+          <div class="trend up">+8.4% this month</div>
+          <ul>
+            <li><span>Daily card spend</span><strong>$124.91</strong></li>
+            <li><span>Savings growth</span><strong>$1,420</strong></li>
+            <li><span>Invest auto-roundup</span><strong>Active</strong></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cards" id="products">
+        <article>
+          <h3>Smart Checking</h3>
+          <p>Zero hidden fees, real-time alerts, and AI budget insights.</p>
+        </article>
+        <article>
+          <h3>Goal Savings Pods</h3>
+          <p>Create named saving pockets and automate progress weekly.</p>
+        </article>
+        <article>
+          <h3>Fraud Shield</h3>
+          <p>Suspicious activity detection with one-tap card freeze support.</p>
+        </article>
+      </section>
+
+      <section class="security" id="security">
+        <h2>Security-first by design</h2>
+        <p>
+          Biometric access, encrypted sessions, transaction anomaly monitoring, and guided
+          recovery support via Robot Bot.
+        </p>
+      </section>
+
+      <section class="insights" id="insights">
+        <h2>Money Insights</h2>
+        <div class="insight-grid">
+          <div>
+            <h4>Spending Pattern</h4>
+            <p>Dining spend dropped 12% after budget nudges.</p>
+          </div>
+          <div>
+            <h4>Emergency Fund</h4>
+            <p>On track to hit 6-month target in 4.5 months.</p>
+          </div>
+          <div>
+            <h4>Card Health</h4>
+            <p>No unusual transactions detected this week.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button id="robot-toggle" class="robot-toggle" aria-expanded="false" aria-controls="robot-chat" aria-label="Open robot banking assistant">
+      <span class="robot-face" aria-hidden="true">
+        <span class="eyes"></span>
+      </span>
+      <span class="pulse"></span>
+    </button>
+
+    <section id="robot-chat" class="robot-chat" aria-label="Robot bot chat" hidden>
+      <header>
+        <div class="title-wrap">
+          <span class="mini-bot"></span>
+          <div>
+            <h3>Robot Bot</h3>
+            <p>AI Banking Assistant</p>
+          </div>
+        </div>
+        <button id="close-chat" aria-label="Close chat">x</button>
+      </header>
+
+      <div id="chat" class="chat-window">
+        <article class="msg bot">
+          <p>Hello. I am Robot Bot. Ask me about cards, transfers, fraud, and banking FAQs.</p>
+        </article>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <label for="message" class="sr-only">Type your message</label>
+        <input
+          id="message"
+          name="message"
+          type="text"
+          autocomplete="off"
+          placeholder="Type your banking question"
+          required
+        />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
